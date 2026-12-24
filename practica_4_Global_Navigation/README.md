@@ -36,3 +36,4 @@ Esta práctica ha permitido comprender el funcionamiento del algoritmo GPP y su 
 La utilización de Wave Front permite obtener un campo de costes que facilita la planificación de trayectorias evitando obstáculos.
 Una de las principales dificultades ha sido conseguir que el vehículo siguiera correctamente las rutas, especialmente en las curvas y en las zonas próximas a edificios. Para mejorar su comportamiento se han incorporado márgenes de seguridad y mecanismos de recuperación de trayectoria.
 
+[Grabación de pantalla desde 2026-12-24 19-45-14.webm](https://github.com/user-attachments/assets/f981d9c8-4c00-4533-b657-9eff8407120a)
